@@ -1,0 +1,5 @@
+M,monotone_qhat_decreasing,q_hat_in_range,max_normalised,last_normalised,bounds_hold
+3,True,True,1.752359533,1.0414065,True
+5,True,True,1.40265503,0.9821099041,True
+10,True,True,1.276306725,0.9723615611,True
+50,True,True,1.222728963,0.970934628,True

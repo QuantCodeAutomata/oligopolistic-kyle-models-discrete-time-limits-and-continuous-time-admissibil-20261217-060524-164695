@@ -30,7 +30,7 @@ EXP34_RATE_N_MIN = 64  # smallest N used in the log-log rate regressions (asympt
 # ---------------------------------------------------------------- exp_5 / exp_6: continuous-time equilibria
 EXP56_M = 5  # number of market makers; not specified in the paper
 EXP56_K_PAPER = 100000  # grid steps on [0, 1] (full configuration); not specified in the paper
-EXP56_K_RUN = 10000  # grid steps on [0, 1] executed
+EXP56_K_RUN = 100000  # grid steps on [0, 1] executed; equals the full configuration
 EXP56_N_PATHS_PAPER = 20000  # Monte-Carlo paths (full configuration); not specified in the paper
 EXP56_N_PATHS_RUN = 20000  # Monte-Carlo paths executed
 EXP56_BATCH = 250  # paths simulated at a time (memory chunking only)
